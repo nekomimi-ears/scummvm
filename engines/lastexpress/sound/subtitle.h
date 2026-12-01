@@ -69,7 +69,7 @@ public:
 	void vSubOn();
 	void vSubOff();
 	void clearSubArea();
-	void drawChar(PixMap *destBuf, uint8 whichChar);
+	void drawChar(PixMap *destBuf, uint16 whichChar);
 	void drawSubArea(uint16 *subtitleData);
 	void subThread();
 
