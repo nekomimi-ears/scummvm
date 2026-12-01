@@ -207,7 +207,7 @@ void SubtitleManager::initSubtitles() {
 			}
 
 			for (int i = 0; i < 65536; i++) {
-				_font->charMap[i] = fontStream->readUnit16LE();
+				_font->charMap[i] = fontStream->readUint16LE();
 			}
 
 			for (int i = 0; i < 65536; i++) {
