@@ -206,15 +206,15 @@ void SubtitleManager::initSubtitles() {
 				_font->palette[i] = fontStream->readUint16LE();
 			}
 
-			for (int i = 0; i < 256; i++) {
-				_font->charMap[i] = fontStream->readByte();
+			for (int i = 0; i < 65536; i++) {
+				_font->charMap[i] = fontStream->readUnit16LE();
 			}
 
-			for (int i = 0; i < 256; i++) {
+			for (int i = 0; i < 65536; i++) {
 				_font->charKerning[i] = fontStream->readByte();
 			}
 
-			uint32 sizeOfData = MEM_PAGE_SIZE * archive->size - (16 * sizeof(uint16) + 256 + 256);
+			uint32 sizeOfData = MEM_PAGE_SIZE * archive->size - (16 * sizeof(uint16) + 65536 * sizeof(uint16) + 65536);
 			_font->fontData = (byte *)malloc(sizeOfData);
 
 			assert(_font->fontData);
@@ -297,7 +297,7 @@ void SubtitleManager::clearSubArea() {
 	_engine->getGraphicsManager()->burstBox(80, 420, 480, 38);
 }
 
-void SubtitleManager::drawChar(PixMap *destBuf, uint8 whichChar) {
+void SubtitleManager::drawChar(PixMap *destBuf, uint16 whichChar) {
 	byte *fontPtr = &_font->fontData[(288 * _font->charMap[whichChar] >> 1) + 2];
 
 	for (int row = 0; row < 18; row++) {
