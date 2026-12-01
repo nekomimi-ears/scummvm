@@ -462,8 +462,8 @@ typedef struct TGAHeader {
 
 typedef struct FontData {
 	uint16 palette[16];
-	uint8 charMap[256];
-	uint8 charKerning[256];
+	uint16 charMap[65536];
+	uint8 charKerning[65536];
 	byte *fontData;
 
 	FontData() {
@@ -604,7 +604,7 @@ public:
 	int32 _fightSkipCounter = 0;
 	
 	bool _navigationEngineIsRunning = false;
-	bool _stopUpdatingCharacters = false;
+	bool _stopUpdatingCharacters = false;				
 	bool _charactersUpdateRecursionFlag = false;
 	bool _mouseHasLeftClicked = false;
 	bool _mouseHasRightClicked = false;
