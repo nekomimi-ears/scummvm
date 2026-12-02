@@ -77,7 +77,7 @@ static const ADGameDescription gameDescriptions[] = {
 		"lastexpress",
 		"Interplay Release",
 		{
-			{"HD.HPF",  0, "bcc32d977f92bb52c060a0b4e8589cac", 30715904},
+			{"HD.HPF",  0, "bcc32d977f92bb52c060a0b4e8589cac", 30914560},
 			{"CD1.HPF", 0, "8c86db47304033fcff32c69fddd5a920", 525522944},
 			{"CD2.HPF", 0, "58aa26e782d10ec5d2231e539d2fe6a2", 669581312},
 			{"CD3.HPF", 0, "00554fbf78a2ad391d98578fbbbe1c48", 641128448},
