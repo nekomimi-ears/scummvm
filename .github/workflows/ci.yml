@@ -58,7 +58,7 @@ jobs:
             arch: x64
             triplet: x64-windows
             buildArtifacts: 'true'
-            configFlags: --enable-discord --enable-faad --enable-gif --enable-mikmod --enable-mpeg2 --enable-vpx
+            configFlags: --enable-discord --enable-faad --enable-gif --enable-mikmod --enable-mpeg2 --enable-vpx --enable-libcurl --enable-basic-net --enable-http
           - platform: arm64
             arch: arm64
             triplet: arm64-windows
